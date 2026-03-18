@@ -2,6 +2,7 @@ import React from 'react'
 
 import { useState,useEffect } from 'react'
 import axios from 'axios'
+import { useNavigate } from 'react-router-dom'
 
 
 
@@ -12,6 +13,7 @@ const GetProducts = () => {
   const[loading,setLoading]=useState("")
   const[error,setError]=useState("")
   const[products,setProducts]=useState([])
+  const navigate=useNavigate("")
 
   // A variable to store our images
 
@@ -79,7 +81,7 @@ const GetProducts = () => {
                <b className='text-warning'>{product.product_cost}</b>
 
                <br />
-               <input type="buton" value='Make payments' className='btn bg-success w-100' />
+               <input type="buton" value='Purchase Now' className='btn bg-success w-100' onClick={()=>navigate("/mpesa",{state:{product}})}/>
 
 
 

@@ -32,7 +32,7 @@ function App() {
         <Route path='/signin' element={<SignIn/>}></Route>
         <Route path='/addproducts' element={<AddProducts/>}></Route>
         <Route path='/getproducts' element={<GetProducts/>}></Route>
-        <Route path='/mpesapayment' element={<MpesaPayment/>}></Route>
+        <Route path='/mpesa' element={<MpesaPayment/>}></Route>
         
       </Routes>
         
